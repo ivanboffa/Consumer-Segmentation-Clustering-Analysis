@@ -2,6 +2,13 @@
 
 Market segmentation for Ixmør, a brand of organic sandwich spreads, using hierarchical and k-means clustering in R. Individual assignment for the course Statistical Learning (MSc Marketing Analytics & Data Science, University of Groningen, 2026).
 
+**Result:** the two target segments cover 65% of the market, not the 40% management expected, and the foodies are mostly men who care about salt and fat rather than health.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/key-result-dark.svg">
+  <img src="figures/key-result-light.svg" width="640" alt="Dot plot: foodies (34.8%) score highest on salt and fattiness, sustainability-oriented buyers (30.6%) on appearance, organic content and recycling, uninvolved buyers (34.6%) lowest on most attributes.">
+</picture>
+
 ## Problem
 
 Management expected two target segments, sustainability-oriented consumers and "foodies", together making up about 40% of the market. The assignment was to test that assumption with survey data and describe the segments that actually exist.
@@ -16,11 +23,11 @@ Management expected two target segments, sustainability-oriented consumers and "
 
 ## Results
 
-The two target segments together account for more than 70% of the market, well above management's estimate.
+The two target segments together account for 65% of the 497 valid responses (325 people), well above management's estimate of 40%.
 
-- Uninvolved: low interest in all product attributes.
-- Foodies: care most about taste (4.25), fattiness (4.88) and salt (5.15). Unlike management assumed, this segment is mostly male.
-- Sustainability-oriented: care most about recycling (4.74) and organic content (4.80), and are on average about seven years older than the other segments.
+- Uninvolved (34.6%): low interest in all product attributes.
+- Foodies (34.8%): care most about taste (4.25), fattiness (4.88) and salt (5.15). Unlike management assumed, this segment is mostly male.
+- Sustainability-oriented (30.6%): care most about appearance (5.04), organic content (4.80) and recycling (4.74), and are on average about seven years older than the other segments.
 
 Age and gender differ significantly between segments; region does not (p = 0.74).
 
@@ -35,6 +42,7 @@ Age and gender differ significantly between segments; region does not (p = 0.74)
 ```
 code/segmentation_analysis.R   data preparation, clustering, validation and profiling
 docs/report.pdf                written report
+figures/                       key chart
 ```
 
 R packages: cluster, mclust, dplyr, MASS, RColorBrewer.
